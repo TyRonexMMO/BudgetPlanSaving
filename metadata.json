@@ -1,0 +1,5 @@
+{
+  "name": "Modern Money Saving Dashboard",
+  "description": "A clean, responsive, and professional dashboard to manage your finances according to the 10% (Personal), 20% (Family), and 70% (Savings) rule. Track your budget daily by adding income and expenses, with automatic calculations and data persistence.",
+  "requestFramePermissions": []
+}
